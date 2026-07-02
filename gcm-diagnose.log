@@ -1,0 +1,193 @@
+﻿Diagnose log at 2026-07-02T04:10:28Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\praka
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=SURYA_DELL
+GIT_TRACE2_PARENT_SID=80b8cab5-0614-4fec-a724-536519c26aad
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\praka\OneDrive
+ChocolateyLastPathUpdate=134267617685026331
+PYTHON_BASIC_REPL=1
+BUNDLED_DEBUGPY_PATH=c:\Users\praka\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy
+JAVA_TOOL_OPTIONS=-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+LANG=en_US.UTF-8
+TMP=C:\Users\praka\AppData\Local\Temp
+PROCESSOR_REVISION=6000
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+GIT_ASKPASS=c:\Users\praka\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\praka\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\praka\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+ProgramW6432=C:\Program Files
+JAVA_HOME=C:\Users\praka\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21
+USERDOMAIN=SURYA_DELL
+ProgramFiles(x86)=C:\Program Files (x86)
+VSCODE_NONCE=ff8a02df-518c-4272-93ed-1dcac507e32f
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\praka\bin;C:\Users\praka\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\gradle\latest\bin;C:\Users\praka\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\maven\latest\bin;C:\Users\praka\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;C:\Program Files\Common Files\Oracle\Java\javapath;E:\app\oracle\product\10.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\cursor\resources\app\bin;C:\MinGW\bin;C:\Program Files\Java\jdk-23\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\ffmpeg-8.1.1-essentials_build\bin;C:\Users\praka\AppData\Local\Microsoft\WindowsApps;C:\Users\praka\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\praka\AppData\Roaming\npm;C:\Users\praka\AppData\Local\Python\bin;c:\Users\praka\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=26
+PROCESSOR_IDENTIFIER=AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD
+TMPDIR=C:\Users\praka\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+PROMPT=$P$G
+TERM_PROGRAM_VERSION=1.126.0
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\praka\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+PSModulePath=%ProgramFiles%\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PUBLIC=C:\Users\Public
+NUMBER_OF_PROCESSORS=12
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\praka\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-6fe4743592ff1615.txt
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-37e50e719e-sock
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_3968_ZHBLFLHNITJWGIXN
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramFiles=C:\Program Files (x86)
+ChocolateyInstall=C:\ProgramData\chocolatey
+VSCODE_GIT_ASKPASS_NODE=C:\Users\praka\AppData\Local\Programs\Microsoft VS Code\Code.exe
+SystemRoot=C:\WINDOWS
+PYTHONSTARTUP=c:\Users\praka\AppData\Roaming\Code\User\workspaceStorage\7b41d65e24aedb020eaaa1aff43222f5\ms-python.python\pythonrc.py
+HOME=C:\Users\praka
+CommonProgramW6432=C:\Program Files\Common Files
+LOGONSERVER=\\SURYA_DELL
+USERPROFILE=C:\Users\praka
+COLORTERM=truecolor
+USERDOMAIN_ROAMINGPROFILE=SURYA_DELL
+APPDATA=C:\Users\praka\AppData\Roaming
+HOMEDRIVE=C:
+USERNAME=praka
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+OneDriveConsumer=C:\Users\praka\OneDrive
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\praka\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\praka\AppData\Local\Temp\64f34ef4a5cbbd72780c7046'... OK
+Reading from temporary file 'C:\Users\praka\AppData\Local\Temp\64f34ef4a5cbbd72780c7046'... OK
+Deleting temporary file 'C:\Users\praka\AppData\Local\Temp\64f34ef4a5cbbd72780c7046'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\praka
+UserDataDirectoryPath: C:\Users\praka\.gcm
+GetCurrentDirectory(): C:\Users\praka\Downloads\i-Sensei\i-Sensei
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:55408/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.52.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/praka/Downloads/i-Sensei/i-Sensei/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=main
+file:C:/Users/praka/.gitconfig	user.name=Surya Prakash
+file:C:/Users/praka/.gitconfig	user.email=prakashsurya12234@gmail.com
+file:C:/Users/praka/.gitconfig	credential.helper=manager
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	branch.main.vscode-merge-base=origin/master
+file:.git/config	remote.origin.url=https://github.com/surya-workspace/i-Sensei.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\praka\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\praka\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
